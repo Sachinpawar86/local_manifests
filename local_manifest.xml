@@ -3,6 +3,7 @@
 
   <remote name="Sachinpawar86" fetch="https://github.com/Sachinpawar86/" />
   <remote name="Sachin" fetch="https://gitlab.com/sachinbarange86/" />
+  <remote name="romgharti" fetch="https://gitlab.com/romgharti/" />
   <remote name="Project" fetch="https://github.com/" />
 
   <!-- Device -->
@@ -10,8 +11,8 @@
   <project path="device/xiaomi/sm6150-common" name="device_xiaomi_sm6150-common" remote="Sachinpawar86" revision="Lunaris-16-QPR2" clone-depth="1" />
 
   <!-- Vendor -->
-  <project path="vendor/xiaomi/mojito" name="android_vendor_xiaomi_mojito" remote="Sachin" revision="16" clone-depth="1" />
-  <project path="vendor/xiaomi/sm6150-common" name="android_vendor_xiaomi_sm6150-common" remote="Sachin" revision="16" clone-depth="1" />
+  <project path="vendor/xiaomi/mojito" name="android_vendor_xiaomi_mojito" remote="romgharti" revision="16" clone-depth="1" />
+  <project path="vendor/xiaomi/sm6150-common" name="android_vendor_xiaomi_sm6150-common" remote="romgharti" revision="16" clone-depth="1" />
   <project path="vendor/xiaomi/mojito-leicacamera" name="android-vendor-xiaomi-mojito-leicacamera-16" remote="Sachin" revision="main" clone-depth="1" />
 
   <!-- Kernel -->

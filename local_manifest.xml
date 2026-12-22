@@ -20,8 +20,9 @@
 
   <!-- Hardware -->
   <project path="hardware/xiaomi" name="android_hardware_xiaomi_mojito" remote="Sachinpawar86" revision="mojito" clone-depth="1" />
+  <project path="hardware/dolby" name="hardware_dolby" remote="Sachinpawar86" revision="Dolby-Vision-2.1" clone-depth="1" />
 
   <!-- Apps -->
-  <project path="packages/apps/ViPER4AndroidFX" name="TogoFire/packages_apps_ViPER4AndroidFX" remote="Project" revision="v4a" clone-depth="1" />
+  <project path="packages/apps/LunarisDolby" name="packages_apps_LunarisDolby" remote="Sachinpawar86" revision="16.0" clone-depth="1" />
 
 </manifest>
